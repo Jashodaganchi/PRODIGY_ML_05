@@ -1,0 +1,2 @@
+Training completed successfully
+Final Accuracy: 0.8619999885559082
